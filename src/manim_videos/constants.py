@@ -1,0 +1,17 @@
+from manim import BLUE, GREEN, WHITE, YELLOW
+
+# Vertical video defaults
+BG_COLOR = "#1a1a2e"
+TITLE_COLOR = WHITE
+ACCENT_COLOR = YELLOW
+MATH_COLOR = BLUE
+HIGHLIGHT_COLOR = GREEN
+
+TITLE_FONT_SIZE = 48
+BODY_FONT_SIZE = 36
+MATH_FONT_SIZE = 42
+
+# Safe zone margins (Manim units, frame is 9×16)
+MARGIN_X = 0.6
+MARGIN_TOP = 1.2
+MARGIN_BOTTOM = 1.4

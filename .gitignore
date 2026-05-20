@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Manim
+media/
+.manim_cache/
+
+# Outputs
+renders/**/*.mp4
+renders/**/*.mov
+renders/**/*.gif
+renders/**/*.png
+renders/**/*.jpg
+!renders/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
