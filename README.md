@@ -59,11 +59,27 @@ export PYTHONPATH=".:src"
 manim render -ql scenes/one_offs/demo_vertical.py DemoVertical
 ```
 
+## Video format (reference sample)
+
+Layout matches `media/video_samples/mainm_sample.mp4`:
+
+- **Black background**, 9:16 vertical, ~24 s
+- **Top:** title in salmon text + pink rounded box
+- **Center:** white axes + red plot
+- **Bottom:** LaTeX equation + cyan rounded box
+
+See `notes/format_reference.md`. Example scene:
+
+```bash
+python scripts/render.py scenes/one_offs/heart_equation.py HeartEquation -q h
+```
+
 ## Create a new video
 
 1. Add a note in `notes/` (hook, beats, captions).
 2. Add a scene in `scenes/` extending `VerticalMathScene`.
-3. Render with `scripts/render.py`.
+3. Use `title_block()`, `standard_axes()`, `equation_block()` from `manim_videos.style`.
+4. Render with `scripts/render.py`.
 
 ## License
 

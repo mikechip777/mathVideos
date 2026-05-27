@@ -1,40 +1,35 @@
-from manim import FadeIn, Scene, Text, Write
+from manim import FadeIn, Scene, VGroup
 
 from config.tiktok import apply_tiktok_preset
-from manim_videos.constants import (
-    ACCENT_COLOR,
-    BG_COLOR,
-    BODY_FONT_SIZE,
-    TITLE_COLOR,
-    TITLE_FONT_SIZE,
-)
-from manim_videos.layout import caption_zone, center_safe, title_zone
+from manim_videos.constants import BG_COLOR
+from manim_videos.style import equation_block, standard_axes, title_block
 
 
 class VerticalMathScene(Scene):
-    """Base scene with TikTok preset, background, and common helpers."""
+    """
+    Base scene matching mainm_sample.mp4 layout:
+    black background, title box (top), content (center), equation box (bottom).
+    """
 
     def setup(self) -> None:
         apply_tiktok_preset()
         self.camera.background_color = BG_COLOR
 
-    def show_hook(self, text: str, run_time: float = 1.0) -> Text:
-        hook = Text(text, font_size=TITLE_FONT_SIZE, color=ACCENT_COLOR)
-        title_zone(hook)
-        center_safe(hook)
-        self.play(FadeIn(hook), run_time=run_time)
-        return hook
+    def show_format_intro(
+        self,
+        title: str,
+        equation_latex: str,
+        *,
+        run_time: float = 1.0,
+    ) -> tuple[VGroup, VGroup]:
+        """Reveal title and equation boxes (reference video structure)."""
+        title_grp = title_block(title)
+        eq_grp = equation_block(equation_latex)
+        self.play(FadeIn(title_grp), FadeIn(eq_grp), run_time=run_time)
+        return title_grp, eq_grp
 
-    def show_title(self, text: str, run_time: float = 1.0) -> Text:
-        title = Text(text, font_size=TITLE_FONT_SIZE, color=TITLE_COLOR)
-        title_zone(title)
-        center_safe(title)
-        self.play(Write(title), run_time=run_time)
-        return title
-
-    def show_caption(self, text: str, run_time: float = 0.8) -> Text:
-        caption = Text(text, font_size=BODY_FONT_SIZE, color=TITLE_COLOR)
-        caption_zone(caption)
-        center_safe(caption)
-        self.play(FadeIn(caption), run_time=run_time)
-        return caption
+    def add_standard_axes(self, **kwargs):
+        """Create and add minimalist axes in the center panel."""
+        axes, group = standard_axes(**kwargs)
+        self.add(group)
+        return axes

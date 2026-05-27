@@ -1,20 +1,11 @@
-from manim import FadeOut, MathTex, UP
+"""Quick smoke test using the reference video format."""
 
 from manim_videos.templates import VerticalMathScene
 
 
 class DemoVertical(VerticalMathScene):
-    """Smoke-test scene for TikTok layout and rendering."""
+    """Minimal scene to verify title + equation box layout."""
 
     def construct(self) -> None:
-        hook = self.show_hook("Math in 60 seconds")
-        self.wait(0.5)
-        self.play(hook.animate.scale(0.85).to_edge(UP, buff=1.0))
-        self.wait(0.3)
-
-        eq = MathTex(r"a^2 + b^2 = c^2")
-        eq.scale(1.2)
-        self.play(FadeOut(hook), eq.animate.shift([0, -0.5, 0]))
-        self.wait(1)
-
-        self.show_caption("Follow for more proofs")
+        self.show_format_intro("Demo", r"E = mc^2")
+        self.wait(2)

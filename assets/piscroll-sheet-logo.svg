@@ -1,0 +1,13 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PiScroll sheet logo</title>
+  <desc id="desc">A transparent PiScroll logo designed to overlay directly on the notebook sheet from the lesson video.</desc>
+  <circle cx="512" cy="324" r="182" stroke="#8FAFCA" stroke-opacity="0.7" stroke-width="12" stroke-linecap="round" stroke-dasharray="900 250" transform="rotate(-118 512 324)"/>
+  <circle cx="512" cy="324" r="182" stroke="#8A4E2B" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round" stroke-dasharray="110 1035" transform="rotate(34 512 324)"/>
+  <g transform="translate(141 118) scale(1.18)">
+    <path d="M309 72 L419 72 L423 75 L422 111 L374 113 L373 223 L375 230 L384 241 L400 243 L410 235 L416 220 L422 219 L426 222 L424 242 L417 261 L403 278 L394 283 L371 285 L357 279 L347 269 L341 256 L339 212 L342 112 L298 112 L285 234 L281 256 L272 275 L259 285 L244 287 L232 283 L224 273 L222 267 L224 255 L242 230 L259 190 L269 148 L273 112 L241 114 L227 122 L222 128 L219 127 L219 131 L210 138 L204 136 L203 128 L227 93 L240 80 L260 73 Z" transform="translate(4 7)" fill="#8A4E2B" opacity="0.22"/>
+    <path d="M309 72 L419 72 L423 75 L422 111 L374 113 L373 223 L375 230 L384 241 L400 243 L410 235 L416 220 L422 219 L426 222 L424 242 L417 261 L403 278 L394 283 L371 285 L357 279 L347 269 L341 256 L339 212 L342 112 L298 112 L285 234 L281 256 L272 275 L259 285 L244 287 L232 283 L224 273 L222 267 L224 255 L242 230 L259 190 L269 148 L273 112 L241 114 L227 122 L222 128 L219 127 L219 131 L210 138 L204 136 L203 128 L227 93 L240 80 L260 73 Z" fill="#1F1A17"/>
+  </g>
+  <text x="512" y="648" text-anchor="middle" fill="#1F1A17" font-family="Inter, Avenir Next, Segoe UI, Arial, sans-serif" font-size="132" font-weight="700" letter-spacing="-3">PiScroll</text>
+  <path d="M324 690H700" stroke="#355C8A" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round"/>
+  <text x="512" y="748" text-anchor="middle" fill="#355C8A" font-family="Inter, Avenir Next, Segoe UI, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="2">WHERE MATH STOPS THE SCROLL</text>
+</svg>

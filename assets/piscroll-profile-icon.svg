@@ -1,0 +1,19 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PiScroll profile icon</title>
+  <desc id="desc">A high-contrast PiScroll icon optimized for profile pictures and online use.</desc>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(350 300) rotate(45) scale(950)">
+      <stop offset="0" stop-color="#E6DBC5"/>
+      <stop offset="1" stop-color="#C8B89B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="534" cy="536" r="314" fill="#B7AA8E" opacity="0.3"/>
+  <circle cx="512" cy="512" r="314" fill="#F7F1E3"/>
+  <circle cx="512" cy="512" r="300" stroke="#8FAFCA" stroke-width="16" stroke-linecap="round" stroke-dasharray="1460 425" transform="rotate(-118 512 512)"/>
+  <circle cx="512" cy="512" r="300" stroke="#8A4E2B" stroke-opacity="0.8" stroke-width="10" stroke-linecap="round" stroke-dasharray="180 1705" transform="rotate(34 512 512)"/>
+  <g transform="translate(-124 193) scale(2)">
+    <path d="M309 72 L419 72 L423 75 L422 111 L374 113 L373 223 L375 230 L384 241 L400 243 L410 235 L416 220 L422 219 L426 222 L424 242 L417 261 L403 278 L394 283 L371 285 L357 279 L347 269 L341 256 L339 212 L342 112 L298 112 L285 234 L281 256 L272 275 L259 285 L244 287 L232 283 L224 273 L222 267 L224 255 L242 230 L259 190 L269 148 L273 112 L241 114 L227 122 L222 128 L219 127 L219 131 L210 138 L204 136 L203 128 L227 93 L240 80 L260 73 Z" transform="translate(7 10)" fill="#8A4E2B" opacity="0.18"/>
+    <path d="M309 72 L419 72 L423 75 L422 111 L374 113 L373 223 L375 230 L384 241 L400 243 L410 235 L416 220 L422 219 L426 222 L424 242 L417 261 L403 278 L394 283 L371 285 L357 279 L347 269 L341 256 L339 212 L342 112 L298 112 L285 234 L281 256 L272 275 L259 285 L244 287 L232 283 L224 273 L222 267 L224 255 L242 230 L259 190 L269 148 L273 112 L241 114 L227 122 L222 128 L219 127 L219 131 L210 138 L204 136 L203 128 L227 93 L240 80 L260 73 Z" fill="#1F1A17"/>
+  </g>
+</svg>

@@ -15,7 +15,6 @@ def caption_zone(mob) -> None:
 
 def center_safe(mob) -> None:
     """Keep mob horizontally within side safe margins."""
-    mob.move_to(mob.get_center())
     max_width = 9 - 2 * MARGIN_X
     if mob.width > max_width:
         mob.scale_to_fit_width(max_width)

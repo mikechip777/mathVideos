@@ -12,6 +12,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RENDERS_DIR = ROOT / "renders" / "tiktok"
 
+# Vertical resolutions — never use Manim's default 854×480 from -ql on 9:16 frames
+RESOLUTION_BY_QUALITY = {
+    "l": (576, 1024),
+    "m": (720, 1280),
+    "h": (1080, 1920),
+    "p": (1080, 1920),
+    "k": (1080, 1920),
+}
+
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render a Manim scene (TikTok 9:16).")
@@ -54,12 +63,15 @@ def main() -> int:
         [str(ROOT), str(ROOT / "src"), env.get("PYTHONPATH", "")]
     )
 
+    width, height = RESOLUTION_BY_QUALITY[args.quality]
     cmd = [
         sys.executable,
         "-m",
         "manim",
         "render",
         f"-q{args.quality}",
+        "-r",
+        f"{width},{height}",
         "--config_file",
         str(ROOT / "manim.cfg"),
         "--media_dir",

@@ -10,8 +10,12 @@ build/
 venv/
 .env
 
-# Manim
-media/
+# Manim (keep branding + lesson audio that scenes reference)
+media/*
+!media/branding/
+!media/branding/**
+!media/audio/
+!media/audio/tranquil_mindscape_ex1.wav
 .manim_cache/
 
 # Outputs
@@ -27,3 +31,4 @@ renders/**/*.jpg
 .vscode/
 *.swp
 .DS_Store
+*.stream.bin
